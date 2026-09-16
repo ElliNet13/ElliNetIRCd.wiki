@@ -1,4 +1,4 @@
 # ElliNetIRCd wiki!
-This is a asynchronous IRC server.
+This is a asynchronous IRC server written in python.
 
-Check the pages for info.
+Check the sidebar for info.

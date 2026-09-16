@@ -1,4 +1,8 @@
 # ElliNetIRCd Wiki
 
-# Misc
+## Main
 [Home](https://github.com/ElliNet13/ElliNetIRCd/wiki)
+
+## Server hosting guides
+[Setting up your first ElliNetIRCd server](https://github.com/ElliNet13/ElliNetIRCd/wiki/setup-first-server)
+[Troubleshooting](https://github.com/ElliNet13/ElliNetIRCd/wiki/troubleshooting)
