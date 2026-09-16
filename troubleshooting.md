@@ -13,6 +13,7 @@ AI can help read tracebacks and figure out issues you might not know if you are 
 
 ## Ask the community
 The community is small right now but me and anyone else might be able to help you with your problems if you ask in [discussions](https://github.com/ElliNet13/ElliNetIRCd/discussions)!
+There is also a [subreddit](https://www.reddit.com/r/ElliNetIRCd)
 
 Check for duplicates before posting, if there are no duplicates click "New discussions" and choose "Needing help with problems", add the logs with DEBUG enabled in a code block (to mske a code block wrap your logs in \`\`\` on top and bottom). Explain the problem and what you want to do.
 

@@ -1,8 +1,15 @@
 # ElliNetIRCd Wiki
 
 ## Main
-[Home](https://github.com/ElliNet13/ElliNetIRCd/wiki)
+- [Home](https://github.com/ElliNet13/ElliNetIRCd/wiki)
 
 ## Server hosting guides
-[Setting up your first ElliNetIRCd server](https://github.com/ElliNet13/ElliNetIRCd/wiki/setup-first-server)
-[Troubleshooting](https://github.com/ElliNet13/ElliNetIRCd/wiki/troubleshooting)
+- [Setting up your first ElliNetIRCd server](https://github.com/ElliNet13/ElliNetIRCd/wiki/setup-first-server)
+- [Troubleshooting](https://github.com/ElliNet13/ElliNetIRCd/wiki/troubleshooting)
+
+## Plugin development help
+- [Developing plugins](https://github.com/ElliNet13/ElliNetIRCd/wiki/developing-plugins)
+
+## Community
+- [Github discussions](https://github.com/ElliNet13/ElliNetIRCd/discussions)
+- [Reddit](https://www.reddit.com/r/ElliNetIRCd)

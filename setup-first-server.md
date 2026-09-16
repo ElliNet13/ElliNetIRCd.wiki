@@ -24,3 +24,15 @@ This guide will teach you how to set up a ElliNetIRCd server.
 > [!NOTE]
 > ## Having problems?
 > Check [troubleshooting](https://github.com/ElliNet13/ElliNetIRCd/wiki/troubleshooting) for help with issues.
+
+## Installing plugins
+> [!WARNING]
+> Only install plugins you trust. Plugins are not sandboxed and can do anything on your computer, especially with python.
+>
+> Do not create issues on ElliNetIRCd for problems with plugins not included with ElliNetIRCd as I am no association with plugins not created by me and/or not in this project.
+
+Installing plugins is easy, and these are the simple steps to install a plugin:
+1. Download the plugin (Officially supported languages are Python and Lua, plugins can add support for more languages.)
+2. In the folder where you run ElliNetIRCd, create a folder named plugins
+3. Put the plugins in the new folder
+4. Start the server again
