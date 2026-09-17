@@ -19,6 +19,7 @@ This guide will teach you how to set up a ElliNetIRCd server.
     - And these are what you should set
         - Set `HOST` to where you want to host it, `0.0.0.0` to make it public and `127.0.0.1` for testing on your computer only.
         - Set `LOGLEVEL` to what type of logs you want to see, `DEBUG` enables some testing features and gives you everything that is happening and `INFO` is just what matters to a normal host. Recommended to use `INFO` and only use `DEBUG` if developing or having issues.
+    - To see other env vars, use `python -m ellinetircd --help`.
 6. Start the server, everything required is all set up and you can now start the server using `python -m ellinetircd`.
 
 > [!NOTE]
