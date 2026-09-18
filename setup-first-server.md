@@ -26,6 +26,27 @@ This guide will teach you how to set up a ElliNetIRCd server.
 > ## Having problems?
 > Check [troubleshooting](https://github.com/ElliNet13/ElliNetIRCd/wiki/troubleshooting) for help with issues.
 
+## Becoming a operator/admin
+Operators have special permissions, do give yourself (or others) operator
+
+> [!WARNING]
+> User modes (like operator) were added in `1.4.0.dev2`
+
+- Permanent operator:
+    1. Open opers.yaml in any text editor (file is created on first run of ElliNetIRCd)
+    2.  Remove [] from after opers in the file
+    3. Create a new line, type 4 spaces, a dash, another space, then your nickname you use on the server
+    4. Reconnect to the server
+    
+    Example of what opers.yaml should look like after following the steps:
+    ```
+    version: 1
+    opers:
+        - ElliNet13
+    ```
+- Temporary operator
+    You must already be on a account with operator, then you can use `/MODE friendnick +o` and they will have operator until they reconnect. You can also use `/MODE friendnick -o` to remove operator from someone (if they are in opers.yaml it removes operator from them until they reconnect)
+
 ## Installing plugins
 > [!WARNING]
 > Only install plugins you trust. Plugins are not sandboxed and can do anything on your computer, especially with python.
