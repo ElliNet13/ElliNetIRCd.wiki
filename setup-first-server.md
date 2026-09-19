@@ -23,7 +23,8 @@ This guide will teach you how to set up a ElliNetIRCd server.
 6. Start the server, everything required is all set up and you can now start the server using `python -m ellinetircd`.
 
 > [!NOTE]
-> ## Having problems?
+> Having problems?
+>
 > Check [troubleshooting](https://github.com/ElliNet13/ElliNetIRCd/wiki/troubleshooting) for help with issues.
 
 ## Becoming a operator/admin
@@ -46,6 +47,12 @@ Operators have special permissions, do give yourself (or others) operator
     ```
 - Temporary operator
     You must already be on a account with operator, then you can use `/MODE friendnick +o` and they will have operator until they reconnect. You can also use `/MODE friendnick -o` to remove operator from someone (if they are in opers.yaml it removes operator from them until they reconnect)
+    
+## Registering your account
+It is especially recommended to register when you become a operator.
+Check [NickServ documentation](https://github.com/ElliNet13/ElliNetIRCd/wik/NickServ) for more details.
+> [!WARNING]
+> NickServ was added in version `v1.4.0.dev3`
 
 ## Installing plugins
 > [!WARNING]

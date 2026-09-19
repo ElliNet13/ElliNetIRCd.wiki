@@ -9,6 +9,9 @@
 
 ## Plugin development help
 - [Developing plugins](https://github.com/ElliNet13/ElliNetIRCd/wiki/developing-plugins)
+- 
+## End user guides and info
+- [NickServ](https://github.com/ElliNet13/ElliNetIRCd/wiki/NickServ)
 
 ## Community
 - [Github discussions](https://github.com/ElliNet13/ElliNetIRCd/discussions)
