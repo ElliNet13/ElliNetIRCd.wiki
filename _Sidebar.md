@@ -13,6 +13,9 @@
 ## End user guides and info
 - [NickServ](https://github.com/ElliNet13/ElliNetIRCd/wiki/NickServ)
 
+## IRC Protocol Extensions
+- [Numeric Codes](https://github.com/ElliNet13/ElliNetIRCd/wiki/numeric-codes)
+
 ## Community
 - [Github discussions](https://github.com/ElliNet13/ElliNetIRCd/discussions)
 - [Reddit](https://www.reddit.com/r/ElliNetIRCd)
