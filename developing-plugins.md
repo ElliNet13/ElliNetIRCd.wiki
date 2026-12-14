@@ -1,3 +1,6 @@
+> [!WARNING]
+> `v2.0.0` some things, for migrating your plugins, check [the guide](https://github.com/ElliNet13/ElliNetIRCd/blob/master/docs/migrating-to-2.0.md)
+
 # Developing plugins
 Plugins are relatively easy to make if you understand coding.
 These guides for developing plugins expect you to know a bit about coding, and at least a bit about python (Lua is supported, but you might need to read some Python code still and Python can do more then Lua can with the current API).
