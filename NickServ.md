@@ -7,6 +7,9 @@ NickServ is a built in bot on ElliNetIRCd
 > [!WARNING]
 > NickServ was added in version `v1.4.0.dev3`
 
+> [!WARNING]
+> NickServ was upgraded in version `v2.1.0`, this page is not updated yet, send HELP to NickServ for commands.
+
 ## NickServ accounts and operators
 If you are a operator and you register you will only receive +o after logging in. 
 
