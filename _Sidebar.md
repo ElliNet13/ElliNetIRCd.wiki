@@ -8,7 +8,7 @@
 - [Troubleshooting](https://github.com/ElliNet13/ElliNetIRCd/wiki/troubleshooting)
 
 ## Plugin development help
-- [Developing plugins](https://github.com/ElliNet13/ElliNetIRCd/wiki/developing-plugins)
+- [Developing plugins](https://github.com/ElliNet13/ElliNetIRCd/blob/master/docs/plugins.md)
 
 ## End user guides and info
 - [NickServ](https://github.com/ElliNet13/ElliNetIRCd/wiki/NickServ)
