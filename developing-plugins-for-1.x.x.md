@@ -1,5 +1,8 @@
 > [!WARNING]
-> `v2.0.0` some things, for migrating your plugins, check [the guide](https://github.com/ElliNet13/ElliNetIRCd/blob/master/docs/migrating-to-2.0.md)
+> `v2.0.0` some things, for migrating your plugins, check [the guide](https://github.com/ElliNet13/ElliNetIRCd/blob/master/docs/migrating-to-2.0.md).
+
+> [!WARNING]
+> `v2.0.0` has moved plugin dev docs to [a file in the main repo](https://github.com/ElliNet13/ElliNetIRCd/blob/master/docs/plugins.md).
 
 # Developing plugins
 Plugins are relatively easy to make if you understand coding.
